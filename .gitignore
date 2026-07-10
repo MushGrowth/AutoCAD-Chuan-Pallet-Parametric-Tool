@@ -1,0 +1,18 @@
+# AutoCAD temporary and backup files
+*.bak
+*.dwl
+*.dwl2
+*.sv$
+*.ac$
+*.tmp
+plot.log
+
+# Codex local workspace metadata
+.agents/
+.codex/
+
+# Build/test scratch files
+*_latest.dwg
+*_fixed.dwg
+*_new.dwg
+*_Verification.tmp
